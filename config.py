@@ -19,7 +19,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "Nexora Engineering Intelligence"
+    app_name: str = "Nexora Intelligence"
     environment: str = "development"
     debug: bool = False
     log_level: str = "INFO"

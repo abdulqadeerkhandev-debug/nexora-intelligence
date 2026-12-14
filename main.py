@@ -7,7 +7,7 @@ settings = get_settings()
 
 app = FastAPI(
     title=settings.app_name,
-    description="Enterprise AI Engineering Assistant",
+    description="Your Company Brain — Enterprise AI Assistant",
     version="0.1.0"
 )
 
@@ -15,7 +15,7 @@ app = FastAPI(
 @app.get("/")
 async def root():
     return {
-        "message": "Welcome to Nexora Engineering Intelligence"
+        "message": "Welcome to Nexora Intelligence"
     }
 
 

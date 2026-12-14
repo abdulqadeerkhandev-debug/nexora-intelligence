@@ -1,14 +1,14 @@
-# Nexora Engineering Intelligence
+# Nexora Intelligence
 
 **Your Company Brain.**
 
-Nexora is an organisation-level, permission-aware, evidence-first AI assistant that knows company documentation, tickets, code and operational context, answers with citations, and keeps improving through reviewed human corrections.
+Nexora Intelligence is an organisation-level, permission-aware, evidence-first AI assistant that knows company documentation, tickets, code and operational context, answers with citations, and keeps improving through reviewed human corrections.
 
 **Current stage:** Phase 0 — Foundation.
 
 ## The product
 
-Nexora is designed to be used by any team member from Slack, VS Code or a web chat:
+Nexora Intelligence is designed to be used by any team member from Slack, VS Code or a web chat:
 
 - Create an organisation instance from provided database data.
 - Ingest Confluence, Jira, Git repositories, logs, incidents, runbooks, production-support plans and team structure.
@@ -89,4 +89,4 @@ cp .env.example .env
 
 ## Interview summary
 
-> "I'm building Nexora, an organisation-level AI assistant that ingests docs, code, tickets and logs into an ObjectGraph-style index, retrieves evidence at page/section level, cites its sources, creates tickets only with human approval, and improves through reviewed corrections — with guardrails so it can't leak data or act without permission."
+> "I'm building Nexora Intelligence, an organisation-level AI assistant that ingests docs, code, tickets and logs into an ObjectGraph-style index, retrieves evidence at page/section level, cites its sources, creates tickets only with human approval, and improves through reviewed corrections — with guardrails so it can't leak data or act without permission."
